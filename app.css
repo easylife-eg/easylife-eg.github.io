@@ -30,3 +30,9 @@ input[type=checkbox]{width:auto}label{display:flex;flex-direction:column;gap:3px
 dialog.modal{border:none;border-radius:14px;padding:16px;width:min(480px,94vw);max-height:90vh;overflow:auto;direction:rtl;color:var(--tx)}dialog::backdrop{background:#0006}
 .toast{position:fixed;top:14px;inset-inline:14px;margin:auto;max-width:420px;background:#134e4a;color:#fff;padding:10px 14px;border-radius:10px;z-index:20;text-align:center}.toast.warn{background:#92400e}.toast.err{background:var(--err)}
 @media print{.nav,.top,.btn{display:none!important}}
+
+/* login */
+.login{display:flex;justify-content:center;padding:32px 12px}
+.login-card{background:var(--w);border:1px solid var(--bd);border-radius:14px;padding:20px;width:100%;max-width:380px;display:block}
+.login-card h2{color:var(--c);margin:0 0 4px}
+header.top .who{font-size:12px;color:var(--mu);margin-inline-start:auto;font-weight:400}
